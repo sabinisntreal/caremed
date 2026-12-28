@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/caremed/v3/_next/static/chunks/3hj5c12rs-f79.js"
+4:"/caremed/v3/_next/static/chunks/0jledq1pz-fzn.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/caremed/v3/_next/static/chunks/1_4g_y4i2ayh-.js"
+c:I[10595,["$3","$4","$b"],"default"]
+d:I[97367,["$3","$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"open open-plain","children":["$","div",null,{"className":"wrap open-in","children":[["$","div",null,{"className":"open-txt","children":["$undefined",["$","h1",null,{"children":"Request a quotation"}],["$","p",null,{"className":"lead","children":"List what you need, tell us where it goes, and our team replies with availability and price."}],"$undefined"]}],"$undefined"]}]}],["$","section",null,{"className":"sec sec-first","children":["$","$Lc",null,{}]}]],[["$","script","script-0",{"src":"/caremed/v3/_next/static/chunks/1_4g_y4i2ayh-.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"quote","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Request a quotation | Care Med International"}],["$","meta","1",{"name":"description","content":"Build a list of renal care products and request a quotation from Care Med International in Nepal."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://sabinisntreal.github.io/caremed/v3/quote/"}],["$","meta","4",{"property":"og:title","content":"Request a quotation"}],["$","meta","5",{"property":"og:description","content":"Build a list of renal care products and request a quotation from Care Med International in Nepal."}],["$","meta","6",{"property":"og:url","content":"https://sabinisntreal.github.io/caremed/v3/quote/"}],["$","meta","7",{"property":"og:site_name","content":"Care Med International"}],["$","meta","8",{"property":"og:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Request a quotation"}],["$","meta","12",{"name":"twitter:description","content":"Build a list of renal care products and request a quotation from Care Med International in Nepal."}],["$","meta","13",{"name":"twitter:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","link","14",{"rel":"icon","href":"/caremed/v3/logos/icon.png"}],["$","link","15",{"rel":"apple-touch-icon","href":"/caremed/v3/logos/icon.png"}],["$","$L15","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"1QcQGQSJG04alpMkizoxc"}
+f:null
+18:true
+9:300
+9:C
+17:0
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

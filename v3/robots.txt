@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://sabinisntreal.github.io/caremed/v3/sitemap.xml

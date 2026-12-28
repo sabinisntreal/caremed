@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/caremed/v3/_next/static/chunks/3hj5c12rs-f79.js"
+4:"/caremed/v3/_next/static/chunks/0jledq1pz-fzn.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[97367,["$3","$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3","$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"open open-plain","children":["$","div",null,{"className":"wrap open-in","children":[["$","div",null,{"className":"open-txt","children":["$undefined",["$","h1",null,{"children":"Privacy"}],"$undefined","$undefined"]}],"$undefined"]}]}],["$","section",null,{"className":"sec sec-first","children":["$","div",null,{"className":"wrap prose","children":[["$","h2",null,{"children":"What this website collects"}],["$","p",null,{"children":"Nothing is sent to us. This website has no accounts, no advertising trackers and no analytics cookies. Our forms do not send anything to a server: they prepare an email in your own email app, and you decide whether to send it. If you build a quotation list, it is kept only in your own browser."}],["$","h2",null,{"children":"When you contact us"}],["$","p",null,{"children":"If you email or call, we use what you tell us to answer your enquiry. Safety reports may be shared with the manufacturer and Nepal’s Department of Drug Administration. Please leave out medical details that aren’t needed."}],["$","h2",null,{"children":"Questions"}],["$","p",null,{"children":["Write to ",["$","a",null,{"href":"mailto:admin.capd.caremed@gmail.com","children":"admin.capd.caremed@gmail.com"}],"."]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+1:[["children",{"s":"privacy","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy | Care Med International"}],["$","meta","1",{"name":"description","content":"How this website handles your information."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://sabinisntreal.github.io/caremed/v3/privacy/"}],["$","meta","4",{"property":"og:title","content":"Privacy"}],["$","meta","5",{"property":"og:description","content":"How this website handles your information."}],["$","meta","6",{"property":"og:url","content":"https://sabinisntreal.github.io/caremed/v3/privacy/"}],["$","meta","7",{"property":"og:site_name","content":"Care Med International"}],["$","meta","8",{"property":"og:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Privacy"}],["$","meta","12",{"name":"twitter:description","content":"How this website handles your information."}],["$","meta","13",{"name":"twitter:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","link","14",{"rel":"icon","href":"/caremed/v3/logos/icon.png"}],["$","link","15",{"rel":"apple-touch-icon","href":"/caremed/v3/logos/icon.png"}],["$","$L13","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"1QcQGQSJG04alpMkizoxc"}
+d:null
+16:true
+9:300
+9:C
+15:0
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"

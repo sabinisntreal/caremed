@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/caremed/v3/_next/static/chunks/3hj5c12rs-f79.js"
+4:"/caremed/v3/_next/static/chunks/0jledq1pz-fzn.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+c:I[22016,["$3","$4"],""]
+d:I[5014,["$3","$4"],"default"]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+b:["$","img",null,{"src":"/caremed/v3/images/corridor.webp","alt":"A long, bright hospital corridor","style":{"objectPosition":"50% 50%"},"width":1500,"height":1100}]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"open","children":["$","div",null,{"className":"wrap open-in","children":[["$","div",null,{"className":"open-txt","children":["$undefined",["$","h1",null,{"children":"Regulatory compliance, managed end to end"}],["$","p",null,{"className":"lead","children":"Bringing a medical product into Nepal takes more than a shipment. We take care of the steps around it."}],"$undefined"]}],["$","picture",null,{"className":"open-pic","children":"$b"}]]}]}],["$","section",null,{"className":"sec sec-first","children":["$","div",null,{"className":"wrap two","children":[["$","h2",null,{"data-rise":true,"children":"What we take responsibility for"}],["$","ol",null,{"className":"journey","children":[["$","li","Product registration",{"children":[["$","h3",null,{"children":"Product registration"}],["$","p",null,{"children":"With Nepal’s Department of Drug Administration (DDA)."}]]}],["$","li","Import licensing",{"children":[["$","h3",null,{"children":"Import licensing"}],["$","p",null,{"children":"Licences and permissions for each shipment."}]]}],["$","li","Renewals",{"children":[["$","h3",null,{"children":"Renewals"}],["$","p",null,{"children":"Regulatory renewals and ongoing compliance."}]]}],["$","li","Documentation",{"children":[["$","h3",null,{"children":"Documentation"}],["$","p",null,{"children":"Document support for our principal companies."}]]}],["$","li","Liaison",{"children":[["$","h3",null,{"children":"Liaison"}],["$","p",null,{"children":"Working with the DDA on queries and inspections."}]]}]]}]]}]}],["$","section",null,{"className":"sec sec-tint","children":["$","div",null,{"className":"wrap two","children":[["$","h2",null,{"data-rise":true,"children":"For prospective principals"}],["$","div",null,{"data-rise":true,"children":[["$","p",null,{"className":"lead","children":"If you manufacture medical products and need a regulatory and distribution partner in Nepal, our team can walk you through the registration pathway."}],["$","$Lc",null,{"className":"more","href":"/contact/?type=regulatory","children":["Contact our regulatory team",["$","$Ld",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"size":18,"aria-hidden":true}]]}]]}]]}]}]],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+1:[["children",{"s":"regulatory","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Regulatory affairs | Care Med International"}],["$","meta","1",{"name":"description","content":"How Care Med International supports product registration, import licensing and compliance with Nepal’s DDA."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://sabinisntreal.github.io/caremed/v3/regulatory/"}],["$","meta","4",{"property":"og:title","content":"Regulatory affairs"}],["$","meta","5",{"property":"og:description","content":"How Care Med International supports product registration, import licensing and compliance with Nepal’s DDA."}],["$","meta","6",{"property":"og:url","content":"https://sabinisntreal.github.io/caremed/v3/regulatory/"}],["$","meta","7",{"property":"og:site_name","content":"Care Med International"}],["$","meta","8",{"property":"og:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Regulatory affairs"}],["$","meta","12",{"name":"twitter:description","content":"How Care Med International supports product registration, import licensing and compliance with Nepal’s DDA."}],["$","meta","13",{"name":"twitter:image","content":"https://sabinisntreal.github.io/caremed/v3/images/og.jpg"}],["$","link","14",{"rel":"icon","href":"/caremed/v3/logos/icon.png"}],["$","link","15",{"rel":"apple-touch-icon","href":"/caremed/v3/logos/icon.png"}],["$","$L16","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"a":"$@18","u":"$@19","b":"1QcQGQSJG04alpMkizoxc"}
+10:null
+19:true
+9:300
+9:C
+18:0
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
