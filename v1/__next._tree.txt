@@ -1,0 +1,5 @@
+:HL["/caremed/v1/_next/static/chunks/27py_9e63lfa5.css","style"]
+:HL["/caremed/v1/_next/static/media/232c30647b9d6f51.p.3ux75q_53lc_5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/caremed/v1/_next/static/media/3df855c5313a6ce1-s.p.3wiqdwqz1gfqe.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"u2QNkkKbAAWJ9u314G4Zx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
